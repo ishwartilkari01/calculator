@@ -1,0 +1,46 @@
+.calc-container {
+  width: 250px;
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 20px;
+  margin: auto;
+  margin-top: 40px;
+  box-shadow: 0px 0px 25px rgba(0,0,0,0.4);
+}
+
+.calc-display {
+  background: transparent;
+  color: white;
+  font-size: 40px;
+  text-align: right;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #333;
+}
+
+.calc-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  background: #262626;
+  color: #79ff4d;
+  padding: 18px;
+  border-radius: 50%;
+  font-size: 20px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.equal-btn {
+  background: orange !important;
+  color: white !important;
+  font-weight: bold;
+}
